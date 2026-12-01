@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Phaser 3 Webpack Project Template
 
 A Phaser 3 Project Template
